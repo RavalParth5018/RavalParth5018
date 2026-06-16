@@ -17,13 +17,10 @@
 * CSS
 * JavaScript
 * Responsive Web Design
-* Bootstrap
 
 ### Backend
 
 * Python
-* Django
-* PHP
 * MySQL
 
 ### Tools & Platforms
